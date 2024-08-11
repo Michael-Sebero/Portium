@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "candles=1,lit=false": {
+      "model": "portium:candle_1"
+    },
+    "candles=1,lit=true": {
+      "model": "portium:candle_1_lit"
+    },
+    "candles=2,lit=false": {
+      "model": "portium:candle_2"
+    },
+    "candles=2,lit=true": {
+      "model": "portium:candle_2_lit"
+    },
+    "candles=3,lit=false": {
+      "model": "portium:candle_3"
+    },
+    "candles=3,lit=true": {
+      "model": "portium:candle_3_lit"
+    },
+    "candles=4,lit=false": {
+      "model": "portium:candle_4"
+    },
+    "candles=4,lit=true": {
+      "model": "portium:candle_4_lit"
+    }
+  }
+}

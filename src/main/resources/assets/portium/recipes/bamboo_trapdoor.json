@@ -1,0 +1,26 @@
+{
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:bamboo_trapdoor"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:bamboo_planks"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:bamboo_planks"
+    }
+  },
+  "result": {
+    "item": "minecraft:bamboo_trapdoor",
+    "count": 2
+  }
+}

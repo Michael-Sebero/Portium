@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "portium:bamboo_block"
+    },
+    "axis=z": {
+      "model": "portium:bamboo_block",
+      "x": 90
+    },
+    "axis=x": {
+      "model": "portium:bamboo_block",
+      "x": 90,
+      "y": 90
+    },
+    "axis=none": {
+      "model": "portium:bamboo_block"
+    }
+  }
+}

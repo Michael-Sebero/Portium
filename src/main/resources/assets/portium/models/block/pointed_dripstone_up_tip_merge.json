@@ -1,0 +1,6 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "portium:blocks/pointed_dripstone_up_tip_merge"
+  }
+}

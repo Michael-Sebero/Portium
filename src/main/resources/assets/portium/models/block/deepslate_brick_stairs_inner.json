@@ -1,0 +1,8 @@
+{
+  "parent": "block/inner_stairs",
+  "textures": {
+    "bottom": "portium:blocks/deepslate_bricks",
+    "top": "portium:blocks/deepslate_bricks",
+    "side": "portium:blocks/deepslate_bricks"
+  }
+}

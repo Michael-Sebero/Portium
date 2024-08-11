@@ -1,0 +1,26 @@
+{
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:cherry_slab"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:cherry_planks"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:cherry_planks"
+    }
+  },
+  "result": {
+    "item": "minecraft:cherry_slab",
+    "count": 6,
+    "data": 0
+  }
+}

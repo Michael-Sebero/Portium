@@ -1,0 +1,42 @@
+{
+  "ambientocclusion": false,
+  "textures": {
+    "particle": "portium:blocks/pink_petals",
+    "flowerbed": "portium:blocks/pink_petals"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        1.5,
+        8
+      ],
+      "to": [
+        8,
+        1.5,
+        16
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            8,
+            8,
+            16
+          ],
+          "texture": "#flowerbed"
+        },
+        "down": {
+          "uv": [
+            0,
+            8,
+            8,
+            16
+          ],
+          "texture": "#flowerbed"
+        }
+      },
+      "shade": false
+    }
+  ]
+}

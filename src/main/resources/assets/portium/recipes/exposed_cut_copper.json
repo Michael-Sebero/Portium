@@ -1,0 +1,26 @@
+{
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:exposed_cut_copper"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:exposed_copper"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:exposed_copper"
+    }
+  },
+  "result": {
+    "item": "minecraft:exposed_cut_copper",
+    "count": 4
+  }
+}

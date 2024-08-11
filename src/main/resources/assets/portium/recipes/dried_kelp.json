@@ -1,0 +1,22 @@
+{
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:dried_kelp_block"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:dried_kelp"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:dried_kelp_block"
+    }
+  ],
+  "result": {
+    "item": "minecraft:dried_kelp",
+    "count": 9
+  }
+}

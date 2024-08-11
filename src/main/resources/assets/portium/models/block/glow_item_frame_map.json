@@ -1,0 +1,6 @@
+{
+  "parent": "block/item_frame_map",
+  "textures": {
+    "back": "portium:blocks/glow_item_frame"
+  }
+}

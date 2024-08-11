@@ -1,0 +1,50 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "north": "true"
+      },
+      "apply": {
+        "model": "portium:glow_lichen",
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "east": "true"
+      },
+      "apply": {
+        "model": "portium:glow_lichen",
+        "uvlock": true,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": "true"
+      },
+      "apply": {
+        "model": "portium:glow_lichen",
+        "uvlock": true,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": "true"
+      },
+      "apply": {
+        "model": "portium:glow_lichen",
+        "uvlock": true,
+        "y": 270
+      }
+    },
+    {
+      "apply": {
+        "model": "portium:glow_lichen",
+        "x": 90,
+        "uvlock": true
+      }
+    }
+  ]
+}

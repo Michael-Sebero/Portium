@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "sculk_sensor_phase=inactive": {
+      "model": "portium:sculk_sensor"
+    },
+    "sculk_sensor_phase=active": {
+      "model": "portium:sculk_sensor_active"
+    },
+    "sculk_sensor_phase=cooldown": {
+      "model": "portium:sculk_sensor_active"
+    }
+  }
+}

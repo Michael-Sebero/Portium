@@ -1,0 +1,253 @@
+{
+  "parent": "block/block",
+  "textures": {
+    "particle": "portium:blocks/sculk_sensor_bottom",
+    "top": "portium:blocks/sculk_sensor_top",
+    "side": "portium:blocks/sculk_sensor_side",
+    "bottom": "portium:blocks/sculk_sensor_bottom",
+    "tendril": "portium:blocks/sculk_sensor_tendril_inactive"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        8,
+        16
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#top"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#bottom",
+          "cullface": "down"
+        },
+        "north": {
+          "uv": [
+            0,
+            8,
+            16,
+            16
+          ],
+          "texture": "#side",
+          "cullface": "north"
+        },
+        "south": {
+          "uv": [
+            0,
+            8,
+            16,
+            16
+          ],
+          "texture": "#side",
+          "cullface": "south"
+        },
+        "east": {
+          "uv": [
+            0,
+            8,
+            16,
+            16
+          ],
+          "texture": "#side",
+          "cullface": "east"
+        },
+        "west": {
+          "uv": [
+            0,
+            8,
+            16,
+            16
+          ],
+          "texture": "#side",
+          "cullface": "west"
+        }
+      }
+    },
+    {
+      "from": [
+        -1,
+        8,
+        3
+      ],
+      "to": [
+        7,
+        16,
+        3
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            8,
+            16,
+            16
+          ],
+          "texture": "#tendril"
+        },
+        "south": {
+          "uv": [
+            0,
+            8,
+            16,
+            16
+          ],
+          "texture": "#tendril"
+        }
+      },
+      "rotation": {
+        "origin": [
+          3,
+          12,
+          3
+        ],
+        "axis": "y",
+        "angle": 45
+      },
+      "shade": false
+    },
+    {
+      "from": [
+        9,
+        8,
+        13
+      ],
+      "to": [
+        17,
+        16,
+        13
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            8,
+            16,
+            16
+          ],
+          "texture": "#tendril"
+        },
+        "south": {
+          "uv": [
+            0,
+            8,
+            16,
+            16
+          ],
+          "texture": "#tendril"
+        }
+      },
+      "rotation": {
+        "origin": [
+          13,
+          12,
+          13
+        ],
+        "axis": "y",
+        "angle": 45
+      },
+      "shade": false
+    },
+    {
+      "from": [
+        3,
+        8,
+        9
+      ],
+      "to": [
+        3,
+        16,
+        17
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            0,
+            8,
+            16,
+            16
+          ],
+          "texture": "#tendril"
+        },
+        "east": {
+          "uv": [
+            0,
+            8,
+            16,
+            16
+          ],
+          "texture": "#tendril"
+        }
+      },
+      "rotation": {
+        "origin": [
+          3,
+          12,
+          13
+        ],
+        "axis": "y",
+        "angle": 45
+      },
+      "shade": false
+    },
+    {
+      "from": [
+        13,
+        8,
+        -1
+      ],
+      "to": [
+        13,
+        16,
+        7
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            0,
+            8,
+            16,
+            16
+          ],
+          "texture": "#tendril"
+        },
+        "east": {
+          "uv": [
+            0,
+            8,
+            16,
+            16
+          ],
+          "texture": "#tendril"
+        }
+      },
+      "rotation": {
+        "origin": [
+          13,
+          12,
+          3
+        ],
+        "axis": "y",
+        "angle": 45
+      },
+      "shade": false
+    }
+  ]
+}

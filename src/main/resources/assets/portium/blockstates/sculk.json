@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "normal": [
+      {
+        "model": "portium:sculk"
+      },
+      {
+        "model": "portium:sculk_mirrored"
+      },
+      {
+        "model": "portium:sculk",
+        "y": 180
+      },
+      {
+        "model": "portium:sculk_mirrored",
+        "y": 180
+      }
+    ]
+  }
+}

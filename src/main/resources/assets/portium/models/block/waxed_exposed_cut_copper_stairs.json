@@ -1,0 +1,8 @@
+{
+  "parent": "block/stairs",
+  "textures": {
+    "bottom": "portium:blocks/exposed_cut_copper",
+    "top": "portium:blocks/exposed_cut_copper",
+    "side": "portium:blocks/exposed_cut_copper"
+  }
+}

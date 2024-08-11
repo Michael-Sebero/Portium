@@ -1,0 +1,26 @@
+{
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:deepslate_bricks"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:polished_deepslate"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SS",
+    "SS"
+  ],
+  "key": {
+    "S": {
+      "item": "minecraft:polished_deepslate"
+    }
+  },
+  "result": {
+    "item": "minecraft:deepslate_bricks",
+    "count": 4
+  }
+}

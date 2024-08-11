@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=bottom": {
+      "model": "portium:waxed_exposed_cut_copper_slab"
+    },
+    "half=top": {
+      "model": "portium:waxed_exposed_cut_copper_slab_top"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "portium:muddy_mangrove_roots"
+    },
+    "axis=z": {
+      "model": "portium:muddy_mangrove_roots",
+      "x": 90
+    },
+    "axis=x": {
+      "model": "portium:muddy_mangrove_roots",
+      "x": 90,
+      "y": 90
+    },
+    "axis=none": {
+      "model": "portium:muddy_mangrove_roots"
+    }
+  }
+}

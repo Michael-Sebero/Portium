@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_bottom_top",
+  "textures": {
+    "top": "portium:blocks/reinforced_deepslate_top",
+    "bottom": "portium:blocks/reinforced_deepslate_bottom",
+    "side": "portium:blocks/reinforced_deepslate_side"
+  }
+}

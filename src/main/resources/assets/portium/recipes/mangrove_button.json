@@ -1,0 +1,22 @@
+{
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:mangrove_button"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:mangrove_planks"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:mangrove_planks"
+    }
+  ],
+  "result": {
+    "item": "minecraft:mangrove_button",
+    "count": 1
+  }
+}

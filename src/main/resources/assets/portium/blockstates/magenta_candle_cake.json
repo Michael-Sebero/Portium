@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "portium:magenta_candle_cake"
+    },
+    "lit=true": {
+      "model": "portium:magenta_candle_cake_lit"
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "variants": {
+    "facing=north,tilt=none": {
+      "model": "portium:big_dripleaf"
+    },
+    "facing=north,tilt=unstable": {
+      "model": "portium:big_dripleaf"
+    },
+    "facing=north,tilt=partial": {
+      "model": "portium:big_dripleaf_partial_tilt"
+    },
+    "facing=north,tilt=full": {
+      "model": "portium:big_dripleaf_full_tilt"
+    },
+    "facing=east,tilt=none": {
+      "model": "portium:big_dripleaf",
+      "y": 90
+    },
+    "facing=east,tilt=unstable": {
+      "model": "portium:big_dripleaf",
+      "y": 90
+    },
+    "facing=east,tilt=partial": {
+      "model": "portium:big_dripleaf_partial_tilt",
+      "y": 90
+    },
+    "facing=east,tilt=full": {
+      "model": "portium:big_dripleaf_full_tilt",
+      "y": 90
+    },
+    "facing=south,tilt=none": {
+      "model": "portium:big_dripleaf",
+      "y": 180
+    },
+    "facing=south,tilt=unstable": {
+      "model": "portium:big_dripleaf",
+      "y": 180
+    },
+    "facing=south,tilt=partial": {
+      "model": "portium:big_dripleaf_partial_tilt",
+      "y": 180
+    },
+    "facing=south,tilt=full": {
+      "model": "portium:big_dripleaf_full_tilt",
+      "y": 180
+    },
+    "facing=west,tilt=none": {
+      "model": "portium:big_dripleaf",
+      "y": 270
+    },
+    "facing=west,tilt=unstable": {
+      "model": "portium:big_dripleaf",
+      "y": 270
+    },
+    "facing=west,tilt=partial": {
+      "model": "portium:big_dripleaf_partial_tilt",
+      "y": 270
+    },
+    "facing=west,tilt=full": {
+      "model": "portium:big_dripleaf_full_tilt",
+      "y": 270
+    }
+  }
+}

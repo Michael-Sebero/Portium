@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "age=0,upper=false": {
+      "model": "portium:pitcher_crop_bottom_stage_0"
+    },
+    "age=0,upper=true": {
+      "model": "portium:pitcher_crop_top_stage_0"
+    },
+    "age=1,upper=false": {
+      "model": "portium:pitcher_crop_bottom_stage_1"
+    },
+    "age=1,upper=true": {
+      "model": "portium:pitcher_crop_top_stage_1"
+    },
+    "age=2,upper=false": {
+      "model": "portium:pitcher_crop_bottom_stage_2"
+    },
+    "age=2,upper=true": {
+      "model": "portium:pitcher_crop_top_stage_2"
+    },
+    "age=3,upper=false": {
+      "model": "portium:pitcher_crop_bottom_stage_3"
+    },
+    "age=3,upper=true": {
+      "model": "portium:pitcher_crop_top_stage_3"
+    },
+    "age=4,upper=false": {
+      "model": "portium:pitcher_crop_bottom_stage_4"
+    },
+    "age=4,upper=true": {
+      "model": "portium:pitcher_crop_top_stage_4"
+    }
+  }
+}

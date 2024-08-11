@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "portium:ochre_froglight"
+    },
+    "axis=z": {
+      "model": "portium:ochre_froglight",
+      "x": 90
+    },
+    "axis=x": {
+      "model": "portium:ochre_froglight",
+      "x": 90,
+      "y": 90
+    },
+    "axis=none": {
+      "model": "portium:ochre_froglight"
+    }
+  }
+}

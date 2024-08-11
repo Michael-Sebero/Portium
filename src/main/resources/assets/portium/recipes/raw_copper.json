@@ -1,0 +1,22 @@
+{
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:raw_copper"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:raw_copper_block"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:raw_copper_block"
+    }
+  ],
+  "result": {
+    "item": "minecraft:raw_copper",
+    "count": 9
+  }
+}

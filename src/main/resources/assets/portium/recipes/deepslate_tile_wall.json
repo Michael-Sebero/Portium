@@ -1,0 +1,27 @@
+{
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:deepslate_tile_wall"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:deepslate_tiles"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:deepslate_tiles"
+    }
+  },
+  "result": {
+    "item": "minecraft:deepslate_tile_wall",
+    "count": 6,
+    "data": 0
+  }
+}

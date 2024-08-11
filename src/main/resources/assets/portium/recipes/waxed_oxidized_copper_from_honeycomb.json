@@ -1,0 +1,29 @@
+{
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:waxed_oxidized_copper"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:oxidized_copper"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:honeycomb"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:oxidized_copper"
+    },
+    {
+      "item": "minecraft:honeycomb"
+    }
+  ],
+  "result": {
+    "item": "minecraft:waxed_oxidized_copper",
+    "count": 1
+  }
+}

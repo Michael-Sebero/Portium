@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "portium:mangrove_log"
+    },
+    "axis=z": {
+      "model": "portium:mangrove_log",
+      "x": 90
+    },
+    "axis=x": {
+      "model": "portium:mangrove_log",
+      "x": 90,
+      "y": 90
+    },
+    "axis=none": {
+      "model": "portium:mangrove_log"
+    }
+  }
+}

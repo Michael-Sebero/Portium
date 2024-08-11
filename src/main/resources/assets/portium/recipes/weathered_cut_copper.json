@@ -1,0 +1,26 @@
+{
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:weathered_cut_copper"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:weathered_copper"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:weathered_copper"
+    }
+  },
+  "result": {
+    "item": "minecraft:weathered_cut_copper",
+    "count": 4
+  }
+}

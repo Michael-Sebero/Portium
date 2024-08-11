@@ -1,0 +1,29 @@
+{
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:muddy_mangrove_roots"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:mud"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:mangrove_roots"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:mud"
+    },
+    {
+      "item": "minecraft:mangrove_roots"
+    }
+  ],
+  "result": {
+    "item": "minecraft:muddy_mangrove_roots",
+    "count": 1
+  }
+}

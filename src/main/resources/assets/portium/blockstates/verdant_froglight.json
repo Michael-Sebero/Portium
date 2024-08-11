@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "portium:verdant_froglight"
+    },
+    "axis=z": {
+      "model": "portium:verdant_froglight",
+      "x": 90
+    },
+    "axis=x": {
+      "model": "portium:verdant_froglight",
+      "x": 90,
+      "y": 90
+    },
+    "axis=none": {
+      "model": "portium:verdant_froglight"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:raw_gold"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:raw_gold_block"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:raw_gold_block"
+    }
+  ],
+  "result": {
+    "item": "minecraft:raw_gold",
+    "count": 9
+  }
+}

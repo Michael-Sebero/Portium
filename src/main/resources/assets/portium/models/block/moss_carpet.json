@@ -1,0 +1,7 @@
+{
+  "parent": "block/carpet",
+  "textures": {
+    "wool": "portium:blocks/moss_block",
+    "particle": "portium:blocks/moss_block"
+  }
+}

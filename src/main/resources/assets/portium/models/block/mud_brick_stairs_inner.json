@@ -1,0 +1,8 @@
+{
+  "parent": "block/inner_stairs",
+  "textures": {
+    "bottom": "portium:blocks/mud_bricks",
+    "top": "portium:blocks/mud_bricks",
+    "side": "portium:blocks/mud_bricks"
+  }
+}

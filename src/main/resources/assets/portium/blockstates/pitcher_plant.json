@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "upper=false": {
+      "model": "portium:pitcher_plant_bottom"
+    },
+    "upper=true": {
+      "model": "portium:pitcher_plant_top"
+    }
+  }
+}

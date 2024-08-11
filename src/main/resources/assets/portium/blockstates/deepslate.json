@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "portium:deepslate"
+    },
+    "axis=z": {
+      "model": "portium:deepslate",
+      "x": 90
+    },
+    "axis=x": {
+      "model": "portium:deepslate",
+      "x": 90,
+      "y": 90
+    },
+    "axis=none": {
+      "model": "portium:deepslate"
+    }
+  }
+}

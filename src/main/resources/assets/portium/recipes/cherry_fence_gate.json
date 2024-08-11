@@ -1,0 +1,29 @@
+{
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:cherry_fence_gate"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:cherry_planks"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#W#",
+    "#W#"
+  ],
+  "key": {
+    "W": {
+      "item": "minecraft:cherry_planks"
+    },
+    "#": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "minecraft:cherry_fence_gate",
+    "count": 1
+  }
+}

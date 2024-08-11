@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_bottom_top",
+  "textures": {
+    "bottom": "portium:blocks/cobbled_deepslate",
+    "top": "portium:blocks/cobbled_deepslate",
+    "side": "portium:blocks/cobbled_deepslate"
+  }
+}

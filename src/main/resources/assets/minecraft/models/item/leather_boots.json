@@ -1,0 +1,69 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "items/leather_boots",
+    "layer1": "items/leather_boots_overlay"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "portium:trim_type": 0.1
+      },
+      "model": "portium:item/trimmed/leather_boots_quartz_trim"
+    },
+    {
+      "predicate": {
+        "portium:trim_type": 0.2
+      },
+      "model": "portium:item/trimmed/leather_boots_iron_trim"
+    },
+    {
+      "predicate": {
+        "portium:trim_type": 0.3
+      },
+      "model": "portium:item/trimmed/leather_boots_netherite_trim"
+    },
+    {
+      "predicate": {
+        "portium:trim_type": 0.4
+      },
+      "model": "portium:item/trimmed/leather_boots_redstone_trim"
+    },
+    {
+      "predicate": {
+        "portium:trim_type": 0.5
+      },
+      "model": "portium:item/trimmed/leather_boots_copper_trim"
+    },
+    {
+      "predicate": {
+        "portium:trim_type": 0.6
+      },
+      "model": "portium:item/trimmed/leather_boots_gold_trim"
+    },
+    {
+      "predicate": {
+        "portium:trim_type": 0.7
+      },
+      "model": "portium:item/trimmed/leather_boots_emerald_trim"
+    },
+    {
+      "predicate": {
+        "portium:trim_type": 0.8
+      },
+      "model": "portium:item/trimmed/leather_boots_diamond_trim"
+    },
+    {
+      "predicate": {
+        "portium:trim_type": 0.9
+      },
+      "model": "portium:item/trimmed/leather_boots_lapis_trim"
+    },
+    {
+      "predicate": {
+        "portium:trim_type": 1.0
+      },
+      "model": "portium:item/trimmed/leather_boots_amethyst_trim"
+    }
+  ]
+}

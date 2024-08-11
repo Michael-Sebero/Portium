@@ -1,0 +1,26 @@
+{
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:cut_copper_slab"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:cut_copper"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:cut_copper"
+    }
+  },
+  "result": {
+    "item": "minecraft:cut_copper_slab",
+    "count": 6,
+    "data": 0
+  }
+}

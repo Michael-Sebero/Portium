@@ -1,0 +1,7 @@
+{
+  "parent": "block/door_top_rh",
+  "textures": {
+    "bottom": "portium:blocks/cherry_door_bottom",
+    "top": "portium:blocks/cherry_door_top"
+  }
+}

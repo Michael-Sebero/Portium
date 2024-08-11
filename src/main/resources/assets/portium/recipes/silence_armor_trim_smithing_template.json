@@ -1,0 +1,33 @@
+{
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:silence_armor_trim_smithing_template"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:silence_armor_trim_smithing_template"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#S#",
+    "#C#",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:diamond"
+    },
+    "S": {
+      "item": "minecraft:silence_armor_trim_smithing_template"
+    },
+    "C": {
+      "item": "minecraft:cobbled_deepslate"
+    }
+  },
+  "result": {
+    "item": "minecraft:silence_armor_trim_smithing_template",
+    "count": 2
+  }
+}

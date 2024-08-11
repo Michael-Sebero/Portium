@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=bottom": {
+      "model": "portium:deepslate_tile_slab"
+    },
+    "half=top": {
+      "model": "portium:deepslate_tile_slab_top"
+    }
+  }
+}

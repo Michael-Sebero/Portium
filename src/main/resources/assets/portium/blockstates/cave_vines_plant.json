@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "age=0,berries=false": {
+      "model": "portium:cave_vines_plant"
+    },
+    "age=0,berries=true": {
+      "model": "portium:cave_vines_plant_lit"
+    },
+    "age=1,berries=false": {
+      "model": "portium:cave_vines_plant"
+    },
+    "age=1,berries=true": {
+      "model": "portium:cave_vines_plant_lit"
+    },
+    "age=2,berries=false": {
+      "model": "portium:cave_vines_plant"
+    },
+    "age=2,berries=true": {
+      "model": "portium:cave_vines_plant_lit"
+    },
+    "age=3,berries=false": {
+      "model": "portium:cave_vines_plant"
+    },
+    "age=3,berries=true": {
+      "model": "portium:cave_vines_plant_lit"
+    },
+    "age=4,berries=false": {
+      "model": "portium:cave_vines_plant"
+    },
+    "age=4,berries=true": {
+      "model": "portium:cave_vines_plant_lit"
+    },
+    "age=5,berries=false": {
+      "model": "portium:cave_vines_plant"
+    },
+    "age=5,berries=true": {
+      "model": "portium:cave_vines_plant_lit"
+    },
+    "age=6,berries=false": {
+      "model": "portium:cave_vines_plant"
+    },
+    "age=6,berries=true": {
+      "model": "portium:cave_vines_plant_lit"
+    },
+    "age=7,berries=false": {
+      "model": "portium:cave_vines_plant"
+    },
+    "age=7,berries=true": {
+      "model": "portium:cave_vines_plant_lit"
+    }
+  }
+}

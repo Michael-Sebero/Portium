@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "cracked=false,facing=north": {
+      "model": "portium:decorated_pot"
+    },
+    "cracked=false,facing=east": {
+      "model": "portium:decorated_pot"
+    },
+    "cracked=false,facing=south": {
+      "model": "portium:decorated_pot"
+    },
+    "cracked=false,facing=west": {
+      "model": "portium:decorated_pot"
+    },
+    "cracked=true,facing=north": {
+      "model": "portium:decorated_pot"
+    },
+    "cracked=true,facing=east": {
+      "model": "portium:decorated_pot"
+    },
+    "cracked=true,facing=south": {
+      "model": "portium:decorated_pot"
+    },
+    "cracked=true,facing=west": {
+      "model": "portium:decorated_pot"
+    }
+  }
+}

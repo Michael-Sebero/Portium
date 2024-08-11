@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "check_decay=false,decayable=false": {
+      "model": "portium:azalea_leaves"
+    },
+    "check_decay=false,decayable=true": {
+      "model": "portium:azalea_leaves"
+    },
+    "check_decay=true,decayable=false": {
+      "model": "portium:azalea_leaves"
+    },
+    "check_decay=true,decayable=true": {
+      "model": "portium:azalea_leaves"
+    }
+  }
+}

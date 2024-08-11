@@ -1,0 +1,33 @@
+{
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:snout_armor_trim_smithing_template"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:snout_armor_trim_smithing_template"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#S#",
+    "#C#",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:diamond"
+    },
+    "S": {
+      "item": "minecraft:snout_armor_trim_smithing_template"
+    },
+    "C": {
+      "item": "minecraft:blackstone"
+    }
+  },
+  "result": {
+    "item": "minecraft:snout_armor_trim_smithing_template",
+    "count": 2
+  }
+}

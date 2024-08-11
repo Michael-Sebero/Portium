@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "can_summon=false,shrieking=false": {
+      "model": "portium:sculk_shrieker"
+    },
+    "can_summon=false,shrieking=true": {
+      "model": "portium:sculk_shrieker"
+    },
+    "can_summon=true,shrieking=false": {
+      "model": "portium:sculk_shrieker_can_summon"
+    },
+    "can_summon=true,shrieking=true": {
+      "model": "portium:sculk_shrieker_can_summon"
+    }
+  }
+}

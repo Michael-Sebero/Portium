@@ -1,0 +1,27 @@
+{
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:chiseled_deepslate"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:cobbled_deepslate_slab"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#",
+    "#"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:cobbled_deepslate_slab",
+      "data": 0
+    }
+  },
+  "result": {
+    "item": "minecraft:chiseled_deepslate",
+    "count": 1
+  }
+}

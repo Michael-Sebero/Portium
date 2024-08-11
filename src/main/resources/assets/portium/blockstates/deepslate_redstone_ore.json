@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "portium:deepslate_redstone_ore"
+    },
+    "lit=true": {
+      "model": "portium:deepslate_redstone_ore"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "portium:block/calibrated_sculk_sensor_template",
+  "textures": {
+    "amethyst": "minecraft:block/calibrated_sculk_sensor_amethyst",
+    "bottom": "portium:blocks/sculk_sensor_bottom",
+    "side": "portium:blocks/sculk_sensor_side",
+    "calibrated_side": "minecraft:block/calibrated_sculk_sensor_input_side",
+    "tendrils": "portium:blocks/sculk_sensor_tendril_inactive",
+    "top": "minecraft:block/calibrated_sculk_sensor_top",
+    "particle": "portium:blocks/sculk_sensor_bottom"
+  }
+}

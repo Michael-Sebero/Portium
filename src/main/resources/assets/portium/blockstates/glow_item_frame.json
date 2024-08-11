@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "normal": {
+      "model": "portium:glow_item_frame"
+    },
+    "map": {
+      "model": "portium:glow_item_frame_map"
+    }
+  }
+}

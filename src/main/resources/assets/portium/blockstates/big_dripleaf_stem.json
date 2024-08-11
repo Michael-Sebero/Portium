@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "portium:big_dripleaf_stem"
+    },
+    "facing=east": {
+      "model": "portium:big_dripleaf_stem",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "portium:big_dripleaf_stem",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "portium:big_dripleaf_stem",
+      "y": 270
+    }
+  }
+}

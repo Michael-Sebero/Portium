@@ -1,0 +1,27 @@
+{
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:cobbled_deepslate_wall"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:cobbled_deepslate"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:cobbled_deepslate"
+    }
+  },
+  "result": {
+    "item": "minecraft:cobbled_deepslate_wall",
+    "count": 6,
+    "data": 0
+  }
+}

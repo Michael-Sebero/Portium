@@ -1,0 +1,23 @@
+{
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:dye"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:pitcher_plant"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:pitcher_plant"
+    }
+  ],
+  "result": {
+    "item": "minecraft:dye",
+    "count": 2,
+    "data": 6
+  }
+}

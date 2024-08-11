@@ -1,0 +1,33 @@
+{
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:calibrated_sculk_sensor"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:amethyst_shard"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:sculk_sensor"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " # ",
+    "#X#"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:amethyst_shard"
+    },
+    "X": {
+      "item": "minecraft:sculk_sensor"
+    }
+  },
+  "result": {
+    "item": "minecraft:calibrated_sculk_sensor",
+    "count": 1
+  }
+}

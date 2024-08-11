@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_column",
+  "textures": {
+    "end": "portium:blocks/bamboo_block_top",
+    "side": "portium:blocks/bamboo_block"
+  }
+}

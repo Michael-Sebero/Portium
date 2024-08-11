@@ -1,0 +1,26 @@
+{
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:mangrove_wood"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:mangrove_log"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:mangrove_log"
+    }
+  },
+  "result": {
+    "item": "minecraft:mangrove_wood",
+    "count": 3
+  }
+}

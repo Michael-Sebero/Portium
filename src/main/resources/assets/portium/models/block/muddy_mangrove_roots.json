@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_column",
+  "textures": {
+    "end": "portium:blocks/muddy_mangrove_roots_top",
+    "side": "portium:blocks/muddy_mangrove_roots_side"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:cherry_wood"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:cherry_log"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:cherry_log"
+    }
+  },
+  "result": {
+    "item": "minecraft:cherry_wood",
+    "count": 3
+  }
+}

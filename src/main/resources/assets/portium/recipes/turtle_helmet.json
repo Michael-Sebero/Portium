@@ -1,0 +1,26 @@
+{
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:scute"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:turtle_helmet"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "# #"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:scute"
+    }
+  },
+  "result": {
+    "item": "minecraft:turtle_helmet",
+    "count": 1
+  }
+}

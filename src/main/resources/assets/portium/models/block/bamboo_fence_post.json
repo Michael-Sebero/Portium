@@ -1,0 +1,6 @@
+{
+  "parent": "block/fence_post",
+  "textures": {
+    "texture": "portium:blocks/bamboo_planks"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:moss_carpet"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:moss_block"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:moss_block"
+    }
+  },
+  "result": {
+    "item": "minecraft:moss_carpet",
+    "count": 3
+  }
+}

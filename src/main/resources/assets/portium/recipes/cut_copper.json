@@ -1,0 +1,26 @@
+{
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:cut_copper"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:copper_block"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:copper_block"
+    }
+  },
+  "result": {
+    "item": "minecraft:cut_copper",
+    "count": 4
+  }
+}

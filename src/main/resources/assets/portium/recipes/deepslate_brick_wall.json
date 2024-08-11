@@ -1,0 +1,27 @@
+{
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:deepslate_brick_wall"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:deepslate_bricks"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:deepslate_bricks"
+    }
+  },
+  "result": {
+    "item": "minecraft:deepslate_brick_wall",
+    "count": 6,
+    "data": 0
+  }
+}

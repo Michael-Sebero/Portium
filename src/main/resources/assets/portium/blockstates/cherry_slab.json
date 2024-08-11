@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=bottom": {
+      "model": "portium:cherry_slab"
+    },
+    "half=top": {
+      "model": "portium:cherry_slab_top"
+    }
+  }
+}

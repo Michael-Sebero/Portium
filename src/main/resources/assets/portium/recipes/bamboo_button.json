@@ -1,0 +1,22 @@
+{
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:bamboo_button"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:bamboo_planks"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:bamboo_planks"
+    }
+  ],
+  "result": {
+    "item": "minecraft:bamboo_button",
+    "count": 1
+  }
+}

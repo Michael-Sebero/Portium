@@ -1,0 +1,10 @@
+{
+  "parent": "portium:block/template_cake_with_candle",
+  "textures": {
+    "candle": "portium:blocks/light_blue_candle_lit",
+    "particle": "blocks/cake_side",
+    "bottom": "blocks/cake_bottom",
+    "top": "blocks/cake_top",
+    "side": "blocks/cake_side"
+  }
+}

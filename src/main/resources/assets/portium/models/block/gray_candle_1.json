@@ -1,0 +1,7 @@
+{
+  "parent": "portium:block/template_candle",
+  "textures": {
+    "all": "portium:blocks/gray_candle",
+    "particle": "portium:blocks/gray_candle"
+  }
+}

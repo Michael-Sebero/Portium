@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=bottom": {
+      "model": "portium:weathered_cut_copper_slab"
+    },
+    "half=top": {
+      "model": "portium:weathered_cut_copper_slab_top"
+    }
+  }
+}

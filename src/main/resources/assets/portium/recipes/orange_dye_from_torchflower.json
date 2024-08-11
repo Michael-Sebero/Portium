@@ -1,0 +1,23 @@
+{
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:dye"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "minecraft:torchflower"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:torchflower"
+    }
+  ],
+  "result": {
+    "item": "minecraft:dye",
+    "count": 1,
+    "data": 14
+  }
+}

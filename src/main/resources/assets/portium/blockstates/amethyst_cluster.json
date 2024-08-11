@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=up": {
+      "model": "portium:amethyst_cluster"
+    },
+    "facing=down": {
+      "model": "portium:amethyst_cluster",
+      "x": 180
+    },
+    "facing=north": {
+      "model": "portium:amethyst_cluster",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "portium:amethyst_cluster",
+      "x": 90,
+      "y": 180
+    },
+    "facing=east": {
+      "model": "portium:amethyst_cluster",
+      "x": 90,
+      "y": 90
+    },
+    "facing=west": {
+      "model": "portium:amethyst_cluster",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

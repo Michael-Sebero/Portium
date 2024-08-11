@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "portium:cherry_log"
+    },
+    "axis=z": {
+      "model": "portium:cherry_log",
+      "x": 90
+    },
+    "axis=x": {
+      "model": "portium:cherry_log",
+      "x": 90,
+      "y": 90
+    },
+    "axis=none": {
+      "model": "portium:cherry_log"
+    }
+  }
+}

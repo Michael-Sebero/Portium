@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "portium:items/spire_armor_trim_smithing_template"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "portium:blocks/raw_gold_block"
+  }
+}

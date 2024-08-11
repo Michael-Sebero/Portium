@@ -1,0 +1,6 @@
+{
+  "parent": "block/leaves",
+  "textures": {
+    "all": "portium:blocks/cherry_leaves"
+  }
+}
